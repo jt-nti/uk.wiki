@@ -1,0 +1,31 @@
+Work in progress to create a Venn/Euler diagram similar to the one on [the Council of Europe wikipedia page](https://en.wikipedia.org/wiki/Council_of_Europe) but more focused on the UK...
+
+Is this right?
+
+|                            | England | NI | Scotland | Wales | _Ireland_ |
+| -------------------------- | ------- | -- | -------- | ----- | --------- |
+| UK                         | ✔ | ✔ | ✔ | ✔ | |
+| British Isles              | ✔ | | ✔ | ✔ | ✔ |
+| Island of Ireland          | | ✔ | | | ✔ |
+| Common Travel Area         | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Council of Europe          | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Single Market (goods only) | | ✔ | | | |
+
+Include these too?
+- Crown Dependencies (Isle of Mann & Channel Isles)
+- Gibraltar
+- others?
+
+None in the following (yet!)
+- Schengen
+- EFTA
+- EEA (Single Market goods _and_ services?)
+- Customs Union (NI?)
+- EU
+- Euro
+- others?
+
+See
+- https://twitter.com/vivamjm/status/1433179757252853763
+- https://twitter.com/writer_rich/status/1433331644921008134
+- https://twitter.com/JKLDNMAD/status/1431898983853662210?s=19
