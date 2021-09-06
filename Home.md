@@ -12,12 +12,13 @@ Is this right?
 | Single Market (goods only) | | ✔ | | | |
 
 Include these too?
-- Crown Dependencies (Isle of Mann & Channel Isles)
-- Gibraltar
+- Isle of Mann (Crown Dependency)
+- Guernsey and Jersey (Channel Isles & Crown Dependencies)
+- Gibraltar (British Overseas Territory)
 - others?
 
 None in the following (yet!)
-- Schengen
+- Schengen (Gibraltar?)
 - EFTA
 - EEA (Single Market goods _and_ services?)
 - Customs Union (NI?)
