@@ -2,17 +2,19 @@ Work in progress to create a Venn/Euler diagram similar to the one on [the Counc
 
 Is this right?
 
-|                            | England | NI | Scotland | Wales | _Ireland_ |
-| -------------------------- | ------- | -- | -------- | ----- | --------- |
-| UK                         | ✔ | ✔ | ✔ | ✔ | |
-| British Isles              | ✔ | | ✔ | ✔ | ✔ |
-| Island of Ireland          | | ✔ | | | ✔ |
-| Common Travel Area         | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Council of Europe          | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Single Market (goods only) | | ✔ | | | |
-| CE                         | | ✔ | | | ✔ |
-| UKCA                       | ✔ | | ✔ | ✔ | |
-| UKNI                       | | ✔ | | | |
+|                             | England | NI | Scotland | Wales | _Ireland_ |
+| --------------------------- | ------- | -- | -------- | ----- | --------- |
+| UK                          | ✔ | ✔ | ✔ | ✔ | |
+| British Isles               | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Great Britain               | ✔ | | ✔ | ✔ | |
+| Island of Ireland           | | ✔ | | | ✔ |
+| Single Epidemiological Unit | | ✔ | | | ✔ |
+| Common Travel Area          | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Council of Europe           | ✔ | ✔ | ✔ | ✔ | ✔ |
+| EEA                         | | Single Market goods only | | | ✔ |
+| CE                          | | ✔ | | | ✔ |
+| UKCA                        | ✔ | | ✔ | ✔ | |
+| UKNI                        | | ✔ | | | |
 
 Include these too?
 - Isle of Mann (Crown Dependency)
