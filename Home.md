@@ -2,33 +2,30 @@ Work in progress to create a Venn/Euler diagram similar to the one on [the Counc
 
 Is this right?
 
-|                             | England | NI | Scotland | Wales | _Ireland_ |
-| --------------------------- | ------- | -- | -------- | ----- | --------- |
-| UK                          | ✔ | ✔ | ✔ | ✔ | |
-| British Isles               | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Great Britain               | ✔ | | ✔ | ✔ | |
-| Island of Ireland           | | ✔ | | | ✔ |
-| Single Epidemiological Unit | | ✔ | | | ✔ |
-| Common Travel Area          | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Council of Europe           | ✔ | ✔ | ✔ | ✔ | ✔ |
-| EEA                         | | Single Market goods only | | | ✔ |
-| CE                          | | ✔ | | | ✔ |
-| UKCA                        | ✔ | | ✔ | ✔ | |
-| UKNI                        | | ✔ | | | |
+|                              | England | NI | Scotland | Wales | _Ireland_ | _Gibraltar_ |
+| ---------------------------- | ------- | -- | -------- | ----- | --------- | ----------- |
+| UK                           | ✔ | ✔ | ✔ | ✔ | | |
+| Great Britain                | ✔ | | ✔ | ✔ | | |
+| Island of Ireland            | | ✔ | | | ✔ | |
+| Isles of Britain and Ireland | ✔ | ✔ | ✔ | ✔ | ✔ | |
+| Single Epidemiological Unit  | | ✔ | | | ✔ | |
+| Common Travel Area           | ✔ | ✔ | ✔ | ✔ | ✔ | |
+| Schengen Area                | | | | | ✔ | ✔ |
+| Council of Europe            | ✔ | ✔ | ✔ | ✔ | ✔ | |
+| EEA                          | | Single Market goods only | | | ✔ | |
+| Euro                         | | | | | ✔ | |
+| CE                           | | ✔ | | | ✔ | |
+| UKCA                         | ✔ | | ✔ | ✔ | | |
+| UKNI                         | | ✔ | | | | | |
 
 Include these too?
 - Isle of Mann (Crown Dependency)
 - Guernsey and Jersey (Channel Isles & Crown Dependencies)
-- Gibraltar (British Overseas Territory)
 - others?
 
 None in the following (yet!)
-- Schengen (Gibraltar?)
 - EFTA
 - EEA (Single Market goods _and_ services?)
-- Customs Union (NI?)
-- EU
-- Euro
 - others?
 
 See
